@@ -1,6 +1,6 @@
 # Student Profile Exercise
 
-Blitz Academy is preparing name cards for an open day. Each card must show exactly one line with a student's name, age, and grade. Errors keep happening: empty names, negative ages, missing grades — and the printer wastes card stock.
+Blitz is preparing name cards for an open day. Each card must show exactly one line with a student's name, age, and grade. Errors keep happening: empty names, negative ages, missing grades — and the printer wastes card stock.
 
 Your task is to build a tiny, reliable profile module so the secretary can enter student details once, keep them safe, and print a clean line for each card.
 
@@ -23,16 +23,28 @@ Your task is to build a tiny, reliable profile module so the secretary can enter
 
 ## Building the Project
 
-To compile the project (without running tests):
+To compile the project:
 
 ```bash
-mvn -q -DskipTests package
+mvn clean compile
 ```
 
-To compile and run tests (if tests are added):
+## Running the Application
+
+You can run the application in two ways:
+
+**Option 1: Using IntelliJ IDEA** (Recommended for beginners)
+
+1. Open the project in IntelliJ IDEA
+2. Navigate to the `Demo.java` file in `src/main/java/nl/blitz/oop/student/`
+3. Right-click on the file or the `main` method
+4. Select "Run 'Demo.main()'" from the context menu
+5. Alternatively, click the green play button (▶) next to the `main` method
+
+**Option 2: Using Maven Command Line**
 
 ```bash
-mvn test
+mvn exec:java -Dexec.mainClass="nl.blitz.oop.student.Demo"
 ```
 
 ## Grading
