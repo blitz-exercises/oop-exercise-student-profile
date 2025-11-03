@@ -35,22 +35,37 @@ public class Student {
         // this.name = name;
         // this.age = age;
         // this.gradeLevel = gradeLevel;
+        if(name == null || name.isBlank()){
+            throw new IllegalArgumentException("Name cannot be empty.");
+        }
+
+        if(age <= 0){
+            throw new IllegalArgumentException("Age cannot negative nor 0.");
+        }
+        
+        if(gradeLevel == null || gradeLevel.isEmpty()){
+            throw new IllegalArgumentException("Grade level cannot be empty.");
+        }
+
+        this.name = name;
+        this.age = age;
+        this.gradeLevel = gradeLevel;
     }
 
     // TODO: getters only (no setters)
     public String getName() {
         // TODO: return name
-        throw new UnsupportedOperationException("TODO: implement getName()");
+        return name;
     }
 
     public int getAge() {
         // TODO: return age
-        throw new UnsupportedOperationException("TODO: implement getAge()");
+        return age;
     }
 
     public String getGradeLevel() {
         // TODO: return gradeLevel
-        throw new UnsupportedOperationException("TODO: implement getGradeLevel()");
+        return gradeLevel;
     }
 
     /**
@@ -59,8 +74,9 @@ public class Student {
      * "Name: {name} | Age: {age} | Grade: {gradeLevel}"
      */
     public String printProfile() {
-        // TODO: implement formatting
-        throw new UnsupportedOperationException("TODO: implement printProfile()");
-    }
+    return "Name: " + getName() 
+         + " | Age: " + getAge() 
+         + " | Grade: " + getGradeLevel();
+}
 }
 
