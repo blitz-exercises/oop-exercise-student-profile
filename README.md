@@ -1,8 +1,11 @@
 # Student Profile Exercise
 
-Blitz is preparing name cards for an open day. Each card must show exactly one line with a student's name, age, and grade. Errors keep happening: empty names, negative ages, missing grades — and the printer wastes card stock.
+Blitz is preparing name cards for an open day. 
+Each card must show exactly one line with a student's name, age, and grade. 
+Errors keep happening: empty names, negative ages, missing grades — and the printer wastes card stock.
 
-Your task is to build a tiny, reliable profile module so the secretary can enter student details once, keep them safe, and print a clean line for each card.
+Your task is to build a tiny, reliable profile module so the secretary can enter student details once, 
+keep them safe, and print a clean line for each card.
 
 ## Requirements
 
@@ -61,7 +64,8 @@ Feedback is given once you create a pull request to main
 - No public mutable fields
 - Demo creates at least three students and prints their profiles using `printProfile()`
 
-**Note**: CodeRabbit.yaml checks for structural correctness and coding standards. It does NOT provide the solution or verify numeric correctness of calculations.
+**Note**: CodeRabbit.yaml checks for structural correctness and coding standards. 
+It does NOT provide the solution or verify numeric correctness of calculations.
 
 ## Project Structure
 
