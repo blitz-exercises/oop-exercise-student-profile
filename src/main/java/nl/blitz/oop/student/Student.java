@@ -32,25 +32,32 @@ public class Student {
         // if (name == null || name.isBlank()) throw new IllegalArgumentException("Name must not be blank");
         // if (age <= 0) throw new IllegalArgumentException("Age must be positive");
         // if (gradeLevel == null || gradeLevel.isBlank()) throw new IllegalArgumentException("Grade level must not be blank");
-        // this.name = name;
-        // this.age = age;
-        // this.gradeLevel = gradeLevel;
+        if (name == null || name.isEmpty() || name.isBlank()) {throw new IllegalArgumentException("Name cannot be blank");}
+        if (age <= 0) {throw new IllegalArgumentException("Age has to be positive");}
+        if (gradeLevel == null || gradeLevel.isEmpty() || gradeLevel.isBlank()) {throw new IllegalArgumentException("gradeLevel cannot be blank");}
+
+        this.name = name;
+        this.age = age;
+        this.gradeLevel = gradeLevel;
     }
 
     // TODO: getters only (no setters)
     public String getName() {
         // TODO: return name
-        throw new UnsupportedOperationException("TODO: implement getName()");
+        // throw new UnsupportedOperationException("TODO: implement getName()");
+        return name;
     }
 
     public int getAge() {
         // TODO: return age
-        throw new UnsupportedOperationException("TODO: implement getAge()");
+        // throw new UnsupportedOperationException("TODO: implement getAge()");
+        return age;
     }
 
     public String getGradeLevel() {
         // TODO: return gradeLevel
-        throw new UnsupportedOperationException("TODO: implement getGradeLevel()");
+        // throw new UnsupportedOperationException("TODO: implement getGradeLevel()");
+        return gradeLevel;
     }
 
     /**
@@ -60,7 +67,8 @@ public class Student {
      */
     public String printProfile() {
         // TODO: implement formatting
-        throw new UnsupportedOperationException("TODO: implement printProfile()");
+        // throw new UnsupportedOperationException("TODO: implement printProfile()");
+        return "Name: " + name + " | Age: " + age + " | " + gradeLevel;
     }
 }
 
